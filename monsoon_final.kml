@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+<name>Indian Monsoon Visualization</name>
+
+    <Placemark>
+        <Style>
+            <LineStyle>
+                <color>ff00a5ff</color>
+                <width>6</width>
+            </LineStyle>
+        </Style>
+        <LineString>
+            <tessellate>1</tessellate>
+            <coordinates>60.0,10.0,0 60.5,10.655555555555555,0 61.00000000000001,11.28888888888889,0 61.5,11.900000000000002,0 62.00000000000001,12.48888888888889,0 62.50000000000001,13.055555555555555,0 63.000000000000014,13.600000000000003,0 63.5,14.12222222222222,0 64.0,14.622222222222225,0 64.5,15.100000000000001,0 65.0,15.555555555555557,0 65.49999999999999,15.988888888888887,0 66.0,16.4,0 66.5,16.788888888888888,0 67.0,17.15555555555556,0 67.5,17.5,0 68.0,17.822222222222223,0 68.5,18.122222222222224,0 69.0,18.4,0 69.5,18.655555555555555,0 70.0,18.88888888888889,0 70.5,19.1,0 71.0,19.288888888888888,0 71.5,19.455555555555556,0 72.0,19.6,0 72.5,19.72222222222222,0 73.0,19.822222222222223,0 73.5,19.900000000000002,0 74.0,19.955555555555556,0 74.5,19.98888888888889,0 75.0,20.0,0</coordinates>
+        </LineString>
+    </Placemark>
+    
+    <Placemark>
+        <Style>
+            <LineStyle><width>0</width></LineStyle>
+            <PolyStyle>
+                <color>ff00a5ff</color>
+                <outline>0</outline>
+            </PolyStyle>
+        </Style>
+        <Polygon>
+            <outerBoundaryIs>
+                <LinearRing>
+                    <coordinates>
+                        75.0,20.0,0
+                        72.80769995460258,21.201590825094165,0
+                        72.86324179781543,18.70220788051514,0
+                        75.0,20.0,0
+                    </coordinates>
+                </LinearRing>
+            </outerBoundaryIs>
+        </Polygon>
+    </Placemark>
+    
+    <Placemark>
+        <Style>
+            <LineStyle>
+                <color>ff0000ff</color>
+                <width>6</width>
+            </LineStyle>
+        </Style>
+        <LineString>
+            <tessellate>1</tessellate>
+            <coordinates>65.0,5.0,0 65.43333333333334,5.691111111111111,0 65.86666666666667,6.364444444444445,0 66.30000000000001,7.020000000000001,0 66.73333333333333,7.657777777777779,0 67.16666666666667,8.277777777777779,0 67.60000000000002,8.880000000000003,0 68.03333333333333,9.464444444444444,0 68.46666666666667,10.03111111111111,0 68.89999999999999,10.579999999999998,0 69.33333333333334,11.111111111111112,0 69.76666666666665,11.624444444444444,0 70.2,12.12,0 70.63333333333333,12.597777777777779,0 71.06666666666666,13.057777777777778,0 71.5,13.5,0 71.93333333333334,13.924444444444443,0 72.36666666666666,14.33111111111111,0 72.8,14.719999999999999,0 73.23333333333333,15.091111111111111,0 73.66666666666666,15.444444444444445,0 74.1,15.78,0 74.53333333333333,16.09777777777778,0 74.96666666666667,16.39777777777778,0 75.4,16.680000000000003,0 75.83333333333333,16.944444444444443,0 76.26666666666667,17.191111111111113,0 76.7,17.42,0 77.13333333333334,17.63111111111111,0 77.56666666666666,17.824444444444445,0 78.0,18.0,0</coordinates>
+        </LineString>
+    </Placemark>
+    
+    <Placemark>
+        <Style>
+            <LineStyle><width>0</width></LineStyle>
+            <PolyStyle>
+                <color>ff0000ff</color>
+                <outline>0</outline>
+            </PolyStyle>
+        </Style>
+        <Polygon>
+            <outerBoundaryIs>
+                <LinearRing>
+                    <coordinates>
+                        78.0,18.0,0
+                        75.52400145438122,18.34558819727199,0
+                        76.462712569105,16.028516458396812,0
+                        78.0,18.0,0
+                    </coordinates>
+                </LinearRing>
+            </outerBoundaryIs>
+        </Polygon>
+    </Placemark>
+    
+    <Placemark>
+        <Style>
+            <LineStyle>
+                <color>ffff0000</color>
+                <width>6</width>
+            </LineStyle>
+        </Style>
+        <LineString>
+            <tessellate>1</tessellate>
+            <coordinates>95.0,10.0,0 94.5,10.655555555555555,0 94.0,11.28888888888889,0 93.5,11.900000000000002,0 93.00000000000001,12.48888888888889,0 92.50000000000001,13.055555555555555,0 92.00000000000001,13.600000000000003,0 91.49999999999999,14.12222222222222,0 91.00000000000001,14.622222222222225,0 90.5,15.100000000000001,0 90.0,15.555555555555557,0 89.5,15.988888888888887,0 88.99999999999999,16.4,0 88.5,16.788888888888888,0 88.0,17.15555555555556,0 87.5,17.5,0 87.0,17.822222222222223,0 86.5,18.122222222222224,0 86.0,18.4,0 85.5,18.655555555555555,0 85.0,18.88888888888889,0 84.5,19.1,0 84.0,19.288888888888888,0 83.5,19.455555555555556,0 83.0,19.6,0 82.5,19.72222222222222,0 82.0,19.822222222222223,0 81.5,19.900000000000002,0 81.0,19.955555555555556,0 80.5,19.98888888888889,0 80.0,20.0,0</coordinates>
+        </LineString>
+    </Placemark>
+    
+    <Placemark>
+        <Style>
+            <LineStyle><width>0</width></LineStyle>
+            <PolyStyle>
+                <color>ffff0000</color>
+                <outline>0</outline>
+            </PolyStyle>
+        </Style>
+        <Polygon>
+            <outerBoundaryIs>
+                <LinearRing>
+                    <coordinates>
+                        80.0,20.0,0
+                        82.13675820218457,18.70220788051514,0
+                        82.19230004539742,21.201590825094165,0
+                        80.0,20.0,0
+                    </coordinates>
+                </LinearRing>
+            </outerBoundaryIs>
+        </Polygon>
+    </Placemark>
+    
+    <Placemark>
+        <Style>
+            <LineStyle>
+                <color>ffffff00</color>
+                <width>6</width>
+            </LineStyle>
+        </Style>
+        <LineString>
+            <tessellate>1</tessellate>
+            <coordinates>100.0,5.0,0 99.5,5.626666666666667,0 99.0,6.24,0 98.5,6.840000000000001,0 98.0,7.426666666666668,0 97.50000000000001,8.0,0 97.00000000000003,8.560000000000002,0 96.49999999999999,9.106666666666666,0 96.00000000000003,9.64,0 95.5,10.159999999999998,0 95.00000000000001,10.666666666666668,0 94.5,11.159999999999998,0 94.00000000000001,11.64,0 93.5,12.106666666666667,0 93.0,12.559999999999999,0 92.5,13.0,0 92.0,13.426666666666666,0 91.49999999999999,13.84,0 91.0,14.239999999999998,0 90.5,14.626666666666667,0 90.0,15.0,0 89.5,15.36,0 89.0,15.706666666666667,0 88.5,16.04,0 88.0,16.360000000000003,0 87.5,16.666666666666668,0 87.0,16.96,0 86.5,17.240000000000002,0 86.0,17.506666666666668,0 85.5,17.76,0 85.0,18.0,0</coordinates>
+        </LineString>
+    </Placemark>
+    
+    <Placemark>
+        <Style>
+            <LineStyle><width>0</width></LineStyle>
+            <PolyStyle>
+                <color>ffffff00</color>
+                <outline>0</outline>
+            </PolyStyle>
+        </Style>
+        <Polygon>
+            <outerBoundaryIs>
+                <LinearRing>
+                    <coordinates>
+                        85.0,18.0,0
+                        86.4109408401814,15.936205934326729,0
+                        87.49276850914332,18.190013577997416,0
+                        85.0,18.0,0
+                    </coordinates>
+                </LinearRing>
+            </outerBoundaryIs>
+        </Polygon>
+    </Placemark>
+    
+    <Placemark>
+        <Style>
+            <IconStyle>
+                <scale>2.5</scale>
+                <Icon>
+                    <href>https://i.imgur.com/GkfrySi.png</href>
+                </Icon>
+            </IconStyle>
+        </Style>
+        <Point>
+            <coordinates>80,25,0</coordinates>
+        </Point>
+    </Placemark>
+    
+    <Placemark>
+        <Style>
+            <IconStyle>
+                <scale>1.5</scale>
+                <Icon>
+                    <href>https://i.imgur.com/iv0VM6q.png</href>
+                </Icon>
+            </IconStyle>
+        </Style>
+        <Point>
+            <coordinates>78,20,0</coordinates>
+        </Point>
+    </Placemark>
+    
+    <Placemark>
+        <Style>
+            <IconStyle>
+                <scale>1.5</scale>
+                <Icon>
+                    <href>https://i.imgur.com/iv0VM6q.png</href>
+                </Icon>
+            </IconStyle>
+        </Style>
+        <Point>
+            <coordinates>80,22,0</coordinates>
+        </Point>
+    </Placemark>
+    
+    <Placemark>
+        <Style>
+            <IconStyle>
+                <scale>1.5</scale>
+                <Icon>
+                    <href>https://i.imgur.com/iv0VM6q.png</href>
+                </Icon>
+            </IconStyle>
+        </Style>
+        <Point>
+            <coordinates>77,18,0</coordinates>
+        </Point>
+    </Placemark>
+    
+    <Placemark>
+        <Style>
+            <IconStyle>
+                <scale>1.5</scale>
+                <Icon>
+                    <href>https://i.imgur.com/iv0VM6q.png</href>
+                </Icon>
+            </IconStyle>
+        </Style>
+        <Point>
+            <coordinates>75,23,0</coordinates>
+        </Point>
+    </Placemark>
+    
+    <Placemark>
+        <Style>
+            <IconStyle>
+                <scale>1.5</scale>
+                <Icon>
+                    <href>https://i.imgur.com/iv0VM6q.png</href>
+                </Icon>
+            </IconStyle>
+        </Style>
+        <Point>
+            <coordinates>82,19,0</coordinates>
+        </Point>
+    </Placemark>
+    
+    <Placemark>
+        <Style>
+            <IconStyle>
+                <scale>1.5</scale>
+                <Icon>
+                    <href>https://i.imgur.com/iv0VM6q.png</href>
+                </Icon>
+            </IconStyle>
+        </Style>
+        <Point>
+            <coordinates>79,25,0</coordinates>
+        </Point>
+    </Placemark>
+    
+</Document>
+</kml>
