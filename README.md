@@ -1,6 +1,6 @@
-# 🌍 Monsoon Flow Visualization using KML
+# 🌍Demonstration of Arrow generating Visualization using KML
 
-A procedural geospatial visualization tool that generates **monsoon wind patterns** using smooth curves, directional arrows, and weather icons, exported as a **KML file** for visualization in Google Earth or Liquid Galaxy.
+A procedural geospatial visualization tool that generates, in this case **monsoon wind patterns** using smooth curves, directional arrows, and weather icons, exported as a **KML file** for visualization in Google Earth or Liquid Galaxy.
 
 ---
 
@@ -8,7 +8,7 @@ A procedural geospatial visualization tool that generates **monsoon wind pattern
 
 This project simulates large-scale **monsoon systems over the Indian subcontinent** by programmatically generating:
 
-- Curved wind flow paths using **Bezier curves**
+- Curved wind flow/ ocean currents paths using **Bezier curves**
 - Directional arrows to indicate flow
 - Weather icons (rainfall and low-pressure zones)
 - A complete `.kml` file for geospatial visualization
