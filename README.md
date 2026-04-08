@@ -13,7 +13,7 @@ This project simulates large-scale **monsoon systems over the Indian subcontinen
 - Weather icons (rainfall and low-pressure zones)
 - A complete `.kml` file for geospatial visualization
 
-The output can be visualized in tools like **Google Earth** to explore atmospheric patterns interactively.
+The output can be visualized in tools like **Google Earth/Liquid Galaxy** to explore atmospheric patterns interactively.
 
 ---
 
